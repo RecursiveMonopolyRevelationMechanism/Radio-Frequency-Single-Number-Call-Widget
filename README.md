@@ -1,2 +1,14 @@
 # Radio-Frequency-Single-Number-Call-Widget
-Call 1 number defined on setup, anytime using radio frequency
+Call 1 number defined on setup, anytime using radio frequency with knowledge that the app must adhere to RULE 15 of the FCC
+
+MUST NOT CAUSE DAMAGE OR HAZARD TO ANY DEVICE. MUST RECEIVE ALL FORMS OF INCOMING FREQUENCIES / SIGNALS.
+
+WITH EACH DOWNLOAD, (TO AVOID THE PROGRAMMING EXPERIENCE,) 1 PHONE NUMBER MAY BE CALLED FOR THE ENTIRETY OF THE DOWNLOAD.
+
+TO CALL A NEW NUMBER, AN UNINSTALLATION AND REINSTALLATION OF THE APP, WITH NEW NUMBER REGISTERED WHEN SETTING UP, IS THE USER EXPERIENCE.
+
+SIMPLE. 
+
+Jade
+
+Satelite infrastructure in the works. HOLDING IT DOWN, BETWEEN TWO SCYSCRAPERS.
